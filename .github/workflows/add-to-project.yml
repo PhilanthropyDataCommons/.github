@@ -21,7 +21,7 @@ jobs:
           owner: ${{ github.repository_owner }}
 
       - name: Add the issue or pull request to the project
-        uses: actions/add-to-project@v2.0.0
+        uses: actions/add-to-project@v2.0.1
         with:
           project-url: ${{ vars.ADD_TO_PROJECT_URL }}
           github-token: ${{ steps.token.outputs.token }}
